@@ -1,5 +1,3 @@
-Projektiplaan
-
 Kasutatavad kodeerimisvahendid: 
 * Frontend - MaterializeCss (CSS, JavaScript)- http://materializecss.com/
 * Frontend/backend - Handlebars (Java) - https://github.com/jknack/handlebars.java
