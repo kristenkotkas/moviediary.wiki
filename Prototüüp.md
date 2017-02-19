@@ -21,3 +21,4 @@ Statistika lehel saab vaadata erinevat statistikat vaatamiste kohta. Otsingu tö
 
 ### Soovinimekiri
 ![Wishlist](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/wishlist.jpg)
+Soovinimekirja saab kasutaja lisada filme, mida ta soovib vaadata, olgu nendeks siis täiesti uued filmid, või ka juba nähtud linateosed. Lisaks konkreetsele nimekirjale on seal ka otsinguriba, et leida sobiv film, mille kohta näidatakse väga üldist infot. Soovikorral saab kasutaja antud filmi nimekirja lisada. 
