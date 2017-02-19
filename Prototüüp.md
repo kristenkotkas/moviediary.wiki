@@ -17,6 +17,7 @@ Vaadatud filmide ajalugu näitab tabelina ajalugu vaadatud filmide kohta. Seal s
 
 ### Statistika juba vaadatud filmide kohta
 ![Vaadatud filmide statistika](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/stats.jpg)
+Statistika lehel saab vaadata erinevat statistikat vaatamiste kohta. Otsingu töörist on sama, mis ajaloost otsides. Statistikana näidatakse antud vahemiku kõige vaadatumaid filme, graafikut selle kohta, kuidas on vaatamised jaotunud erinevate nädalapäevade vahel. Lisaks saab vaadata ka jaotust vaadatud filmide väljalaske aastate kohta.
 
 ### Soovinimekiri
 ![Wishlist](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/wishlist.jpg)
