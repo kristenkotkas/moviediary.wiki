@@ -8,6 +8,8 @@ Kasutaja kodu on koht, kuhu ta suunatakse kohe pärast sisse logimist. Seal on t
 
 ### Filmide otsing
 ![Filmide vaade](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/movies.jpg)
+Antud lehelt saab otsida filme. Olles film välja valitud, näidatakse selle kohta infot. Lisaks näidatakse seal ka antud filmi vaatamiste infot, ehk see näitab, kui palju ja millal seda filmi varem on nähtud. 
+Filmi vaatamise sissekanne käib ka sealt "Add viewing" kastist. Seal saab kas valida manuaalselt vaatamise algus- ja lõpuaja, või siis vajutades nupule "Now" valitakse vastavalt hetkeaeg kas algus- või lõpuajaks. Lisaks saab ära märkida, kas kasutaja on seda varem näinud ning kas antud lisatav vaatamine oli kinos.
 
 ### Vaadatud filmide ajalugu
 ![Vaadatud filmide ajalugu](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/history.jpg)
