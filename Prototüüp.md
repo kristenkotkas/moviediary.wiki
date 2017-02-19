@@ -1,1 +1,6 @@
 ![Sisselogimise leht](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/sign_in.jpg)
+![Kodu](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/home.jpg)
+![Filmide vaade](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/movies.jpg)
+![Vaadatud filmide ajalugu](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/history.jpg)
+![Vaadatud filmide statistika](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/stats.jpg)
+![Wishlist](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/wishlist.jpg)
