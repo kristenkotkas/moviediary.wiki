@@ -4,6 +4,7 @@ Sisse logimiseks on mitu erinevat võimalust. Saab kiirelt siseneda kasutades Fa
 
 ### Kasutaja koduvaade
 ![Kodu](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/home.jpg)
+Kasutaja kodu on koht, kuhu ta suunatakse kohe pärast sisse logimist. Seal on tal võimalus näha erinevat infot. Seal näidatakse viimati vaadatud filme, ning ka kasutaja kõige vaadatumaid filme. Lisaks on seal info kõigi nähtud filmide kohta: kui palju on kokku vaadatud filme, kui palju neis on esimest korda vaadatud nö. uued filmid. Ning lisaks ka kõikide vaatamiste kestvuste summa.
 
 ### Filmide otsing
 ![Filmide vaade](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/movies.jpg)
