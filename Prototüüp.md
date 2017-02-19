@@ -2,6 +2,7 @@
 ![Sisselogimise leht](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/sign_in.jpg)
 Sisse logimiseks on mitu erinevat võimalust. Saab kiirelt siseneda kasutades Facebooki või Googlet. Lisaks on olemas ka võimalus siseneda ID-kaardiga, ning kui kasutajal ei ole soovi ühtegi neist kasutada, saab niisama lehele registreeruda.
 
+![Navbar](https://raw.githubusercontent.com/kristenkotkas/moviediary/master/misc/proto/navbar.jpg)
 Iga lehe üleval osas on navigatsiooni riba, kust saab valida vastava lehe, kuhu on soov minna.
 
 ### Kasutaja koduvaade
