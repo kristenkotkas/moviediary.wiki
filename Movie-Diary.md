@@ -1,5 +1,3 @@
-# moviediary
-
 [Prototüüp](https://github.com/kristenkotkas/moviediary/wiki/Protot%C3%BC%C3%BCp)
 
 Meeskonna liikmed:
