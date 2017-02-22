@@ -10,5 +10,6 @@ Meeskonna liikmed:
 Viited:
 - [Testkeskkond](https://movies.kyngas.eu)  
 - [Projektiplaan](https://github.com/kristenkotkas/moviediary/wiki/Projektiplaan)
+
 Etapid:
 - [Etapp 1](https://github.com/kristenkotkas/moviediary/wiki/Etapp-1)
