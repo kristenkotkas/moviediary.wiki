@@ -17,7 +17,6 @@ Olles õnnestunult registreerunud, lisatakse vaatamiste tabelisse kasutajale kol
 >Üldkasutatavad CSSi ja Javascripti failid laetakse Google'i ja Cloudflare'i CDN serveritest, et hoida kokku kohalikke ressursse ning tagada kasutajatele kiirem kättesaadavus vajalikele failidele. Juhul kui CDN serverid peaksid olema kättesaamatud, siis serveeritakse puuduolevad failid otse rakendusest.
 
 ###1.10 Rakenduse koodirepositooriumi üles seadmine
->Koodirepositoorium on kätte saadav järgmiselt lingilt. 
 [Koodirepositoorium](https://github.com/kristenkotkas/moviediary)
 
 ###2.1 Andmete surumine
@@ -29,7 +28,8 @@ Olles õnnestunult registreerunud, lisatakse vaatamiste tabelisse kasutajale kol
 ###2.9 Autoriseerimine
 >Kõik kasutajad autoriseeritakse andmebaasi alusel ning neile näidatakse lehti, mis on täidetud ainult neile kättesaadava infoga ehk nad ei näe teiste personaalset infot ja vastupidi.
 
-[###2.10 Prototüüp ](https://github.com/kristenkotkas/moviediary/wiki/Protot%C3%BC%C3%BCp)
+###2.10 Prototüüp 
+[Prototüüp](https://github.com/kristenkotkas/moviediary/wiki/Protot%C3%BC%C3%BCp)
 
 ###3.1 Autentimine (ID-kaart)
 >Kolmanda osapoole autentimine töötab antud rakenduses ka ID-kaardiga. Selleks tuleb esilehel vajutada ID-kaardiga sisenemist kujutavale nupule. Seepeale suunatakse kasutaja rakenduse alamdomeenil olevale vahelehele, kus vahelolev Nginx proksi küsib tema käest sertifikaati, mille ta saab ID-kaardist kasutades oma PIN1-koodi. Vajutades vahelehel jätkamisnuppu saadetakse kasutaja tagasi rakendusse ning rakendus autoriseerib kasutaja Nginx'st saadud info põhjal.
