@@ -5,7 +5,7 @@
 Olles õnnestunult registreerunud, lisatakse vaatamiste tabelisse kasutajale kolm suvalist vaatamist, seda hetkel demonstreerimise eesmärgil.
 
 ###1.2 Andmebaasi andmete esitamine
->Andmebaasist andmete esitamine kajastub näiteks rakenduse „History“ aknas. Seal vastavalt kasutaja antud parameetritele, tehakse andmebaasi päring, mille saadud tulemus kuvatakse ekraanil tabelina.
+>Andmebaasist andmete esitamine kajastub näiteks rakenduse „History“ aknas. Seal vastavalt kasutaja antud parameetritele, tehakse andmebaasi päring, mille saadud tulemus kuvatakse tabelina ekraanil.
 
 ###1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
 >Antud võte avaldub näiteks rakenduse „History“ aknas. Seal, pärast kasutaja poolset otsingu nupu vajutust, väärtustatakse Javascriptis andmebaasi vastust kajastav muutuja vastava JSON objektiga. Seda tsükliga läbides luuakse tabelis tabeli ridu ja veerge kujutav HTML kood.
