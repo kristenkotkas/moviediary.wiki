@@ -29,19 +29,15 @@ Olles õnnestunult registreerunud, lisatakse vaatamiste tabelisse kasutajale kol
 ###2.9 Autoriseerimine
 >Kõik kasutajad autoriseeritakse andmebaasi alusel ning neile näidatakse lehti, mis on täidetud ainult neile kättesaadava infoga ehk nad ei näe teiste personaalset infot ja vastupidi.
 
-###2.10 Prototüüp 
->Prototüüp on kätte saadav järgmiselt lingilt. 
-[Prototüüp](https://github.com/kristenkotkas/moviediary/wiki/Protot%C3%BC%C3%BCp)
+[###2.10 Prototüüp ](https://github.com/kristenkotkas/moviediary/wiki/Protot%C3%BC%C3%BCp)
 
 ###3.1 Autentimine (ID-kaart)
 >Kolmanda osapoole autentimine töötab antud rakenduses ka ID-kaardiga. Selleks tuleb esilehel vajutada ID-kaardiga sisenemist kujutavale nupule. Seepeale suunatakse kasutaja rakenduse alamdomeenil olevale vahelehele, kus vahelolev Nginx proksi küsib tema käest sertifikaati, mille ta saab ID-kaardist kasutades oma PIN1-koodi. Vajutades vahelehel jätkamisnuppu saadetakse kasutaja tagasi rakendusse ning rakendus autoriseerib kasutaja Nginx'st saadud info põhjal.
 
 ###3.5 Rakenduse ülesseadmine testkeskkonda
->Testkeskkond on kätte saadav järgmiselt lingilt. 
 [Testkeskkond](https://movies.kyngas.eu/)  
 Teenusepakkujana kasutame [Vultr'it](https://www.vultr.com/)  .
 
 
 ###3.6 Projektiplaan 
->Projektiplaan on kätte saadav järgmiselt lingilt. 
 [Projektiplaan](https://github.com/kristenkotkas/moviediary/wiki/Projektiplaan)
