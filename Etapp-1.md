@@ -34,10 +34,5 @@ Olles õnnestunult registreerunud, lisatakse vaatamiste tabelisse kasutajale kol
 ###3.1 Autentimine (ID-kaart)
 >Kolmanda osapoole autentimine töötab antud rakenduses ka ID-kaardiga. Selleks tuleb esilehel vajutada ID-kaardiga sisenemist kujutavale nupule. Seepeale suunatakse kasutaja rakenduse alamdomeenil olevale vahelehele, kus vahelolev Nginx proksi küsib tema käest sertifikaati, mille ta saab ID-kaardist kasutades oma PIN1-koodi. Vajutades vahelehel jätkamisnuppu saadetakse kasutaja tagasi rakendusse ning rakendus autoriseerib kasutaja Nginx'st saadud info põhjal.
 
-###3.5 Rakenduse ülesseadmine testkeskkonda
-[Testkeskkond](https://movies.kyngas.eu/)  
-Teenusepakkujana kasutame [Vultr'it](https://www.vultr.com/)  .
-
-
 ###3.6 Projektiplaan 
 [Projektiplaan](https://github.com/kristenkotkas/moviediary/wiki/Projektiplaan)
