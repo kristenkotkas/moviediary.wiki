@@ -28,11 +28,11 @@ Teenusepakkujana kasutame [Vultr'it](https://www.vultr.com/).
 
 `movies.hbs`
 
-Enne filmi otsimist
+<u>Enne filmi otsimist</u>
 ![](http://puu.sh/uFTcr/5b93a167ec.png)
 Võib lugeda valepositiivseks, sest sinna lisatakse sisu (filmi nimi) alles pärast filmi valimist. Olles see tehtud, antud viga ei esine.
 
-Pärast filmi otsimist
+<u>Pärast filmi otsimist</u>
 ![](http://puu.sh/uFTQX/5030a26435.png)
 1. Antud juhul peab nii olema, sest `body`le lisatakse `background` jooskvalt JavaScriptiga. <br>
 2. 100% peaks täiesti õige olema väärtus olema.
