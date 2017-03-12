@@ -19,11 +19,9 @@ Teenusepakkujana kasutame [Vultr'it](https://www.vultr.com/).
 ###5. Jooksvad võtted
 ## HTML kehtivus
 `login.hbs`
-
 ![](http://puu.sh/uFT1W/1c6d3f7b73.png)
 
 `user.hbs`
-
 ![](http://puu.sh/uFT8G/10ea932e98.png)
 
 `movies.hbs`
@@ -38,5 +36,4 @@ Võib lugeda valepositiivseks, sest sinna lisatakse sisu (filmi nimi) alles pär
 2. 100% peaks täiesti õige olema väärtus olema.
 
 `history.hbs`
-
 ![](http://puu.sh/uFU4Y/ae2bc6cbdd.png)
