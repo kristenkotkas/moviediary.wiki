@@ -21,3 +21,7 @@ Teenusepakkujana kasutame [Vultr'it](https://www.vultr.com/).
 `login.hbs`
 
 ![](http://puu.sh/uFT1W/1c6d3f7b73.png)
+
+`user.hbs`
+
+![](http://puu.sh/uFT8G/10ea932e98.png)
