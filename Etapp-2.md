@@ -31,3 +31,7 @@ Teenusepakkujana kasutame [Vultr'it](https://www.vultr.com/).
 - Enne filmi otsimist
 ![](http://puu.sh/uFTcr/5b93a167ec.png)
 Võib lugeda valepositiivseks, sest sinna lisatakse sisu (filmi nimi) alles pärast filmi valimist. Olles see tehtud, antud viga ei esine.
+
+- Pärast filmi otsimist
+![](http://puu.sh/uFTQX/5030a26435.png)
+1. Antud juhul peab nii olema, sest `body`le lisatakse `background` jooskvalt JavaScriptiga.
