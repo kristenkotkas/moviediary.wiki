@@ -3,7 +3,7 @@
 ###1.3 Agregeeritud andmete esitamine
 >Agregeeritud andmete esitamine töötab hetkel kasutaja enda lehel ehk "Me" lehel. Seal parempoole element kuvab kasutajate arvu süsteemis "User count". Hektel on see lihtsalt demonstreerimaks antud võtet.
 
-### 1.5Leheosade hilisem laadimine
+### 1.5 Leheosade hilisem laadimine
 >See avaldub nt. Historys, kui on üle 10 vaatamise, siis ilmub tabeli lõppu nupp "Load more..." mida vajutades päritakse andmebaasist edasi tulev info.
 
 ###1.6 Interaktiivne ehk rakendusesisene abiinfo
