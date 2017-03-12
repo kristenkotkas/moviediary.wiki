@@ -19,4 +19,5 @@ Teenusepakkujana kasutame [Vultr'it](https://www.vultr.com/).
 ###5. Jooksvad võtted
 ## HTML kehtivus
 `login.hbs`
+
 ![](http://puu.sh/uFT1W/1c6d3f7b73.png)
