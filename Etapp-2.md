@@ -18,9 +18,6 @@ Teenusepakkujana kasutame [Vultr'it](https://www.vultr.com/).
 
 ###5. Jooksvad võtted
 ## HTML kehtivus
-`user.hbs`
-![](http://puu.sh/uFT8G/10ea932e98.png)
-
 `movies.hbs`
 
 <u>Enne filmi otsimist</u>
