@@ -25,3 +25,8 @@ Teenusepakkujana kasutame [Vultr'it](https://www.vultr.com/).
 `user.hbs`
 
 ![](http://puu.sh/uFT8G/10ea932e98.png)
+
+`movies.hbs`
+
+![](http://puu.sh/uFTcr/5b93a167ec.png)
+Võib lugeda valepositiivseks, sest sinna lisatakse sisu (filmi nimi) alles pärast filmi valimist. Olles see tehtud, antud viga ei esine.
