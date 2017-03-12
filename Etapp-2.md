@@ -31,3 +31,4 @@ Võib lugeda valepositiivseks, sest sinna lisatakse sisu (filmi nimi) alles pär
 
 `history.hbs`
 ![](http://puu.sh/uFU4Y/ae2bc6cbdd.png)
+Kasutades kalendrit lisab Materialize'i raamistik JavaScriptiga need sildid, mis ei ole aga standardiga kooskõlas.
