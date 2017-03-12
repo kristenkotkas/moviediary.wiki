@@ -4,7 +4,7 @@
 >Agregeeritud andmete esitamine töötab hetkel kasutaja enda lehel ehk "Me" lehal. Seal parempoole element kuvab kasutajate arvu süsteemis "User count". Hektel on see lihtsalt demonstreerimaks antud võtet.
 
 ###1.6 Interaktiivne ehk rakendusesisene abiinfo
->Abiinfo avaldub näiteks "History" lehel. Seal liikudes hiirega kahe _checkboxi _peale, ilmub info antud valikute kohta.
+>Abiinfo avaldub näiteks "History" lehel. Seal liikudes hiirega kahe **checkboxi **peale, ilmub info antud valikute kohta.
 
 ###2.4 AJAX kasutamine
 >
