@@ -34,5 +34,5 @@ Võib lugeda valepositiivseks, sest sinna lisatakse sisu (filmi nimi) alles pär
 
 Pärast filmi otsimist
 ![](http://puu.sh/uFTQX/5030a26435.png)
-1. Antud juhul peab nii olema, sest `body`le lisatakse `background` jooskvalt JavaScriptiga. 
+1. Antud juhul peab nii olema, sest `body`le lisatakse `background` jooskvalt JavaScriptiga. <br>
 2. 100% peaks täiesti õige olema väärtus olema.
