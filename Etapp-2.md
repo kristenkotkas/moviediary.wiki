@@ -1,4 +1,4 @@
-##Etapp 2
+## Etapp 2
 
 ### 1.3 Agregeeritud andmete esitamine
 >Agregeeritud andmete esitamine töötab hetkel kasutaja enda lehel ehk "Me" lehel. Seal parempoole element kuvab kasutajate arvu süsteemis "User count". Hektel on see lihtsalt demonstreerimaks antud võtet.
