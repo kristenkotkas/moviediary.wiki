@@ -16,7 +16,7 @@
 >Keelt saab hetkel vahetada sisse logimise lehel. Valides sobiv lipp alt nuppude juurest, valitakse vastav keel.
 
 ### 3.5 Rakenduse ülesseadmine testkeskkonda
-[Testkeskkond](https://movies.kyngas.eu/)  
+>[Testkeskkond](https://movies.kyngas.eu/)  
 Teenusepakkujana kasutame [Vultr'it](https://www.vultr.com/).
 
 ### 5. Jooksvad võtted
