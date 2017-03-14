@@ -1,25 +1,25 @@
 ##Etapp 2
 
-###1.3 Agregeeritud andmete esitamine
+### 1.3 Agregeeritud andmete esitamine
 >Agregeeritud andmete esitamine töötab hetkel kasutaja enda lehel ehk "Me" lehel. Seal parempoole element kuvab kasutajate arvu süsteemis "User count". Hektel on see lihtsalt demonstreerimaks antud võtet.
 
 ### 1.5 Leheosade hilisem laadimine
 >See avaldub nt. Historys, kui on üle 10 vaatamise, siis ilmub tabeli lõppu nupp "Load more..." mida vajutades päritakse andmebaasist edasi tulev info.
 
-###1.6 Interaktiivne ehk rakendusesisene abiinfo
+### 1.6 Interaktiivne ehk rakendusesisene abiinfo
 >Abiinfo avaldub näiteks "History" lehel. Seal liikudes hiirega kahe <i>checkboxi</i> peale, ilmub info antud valikute kohta.
 
-###2.4 AJAX kasutamine
+### 2.4 AJAX kasutamine
 >AJAX kasutamine töötab hetkel kasutaja enda lehel ehk "Me" lehel. Seal parempoole element kuvab kasutajate arvu süsteemis "User count". Hektel on see lihtsalt demonstreerimaks antud võtet.
 
-###2.8 Mitmekeelne kasutajaliides
+### 2.8 Mitmekeelne kasutajaliides
 >Keelt saab hetkel vahetada sisse logimise lehel. Valides sobiv lipp alt nuppude juurest, valitakse vastav keel.
 
-###3.5 Rakenduse ülesseadmine testkeskkonda
+### 3.5 Rakenduse ülesseadmine testkeskkonda
 [Testkeskkond](https://movies.kyngas.eu/)  
 Teenusepakkujana kasutame [Vultr'it](https://www.vultr.com/).
 
-###5. Jooksvad võtted
+### 5. Jooksvad võtted
 ## HTML kehtivus
 `movies.hbs`
 
