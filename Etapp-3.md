@@ -12,10 +12,6 @@ https://github.com/FortAwesome/Font-Awesome/issues/4207
 3174,3204,7196,7285,7363,7405,7441,7477,7584,7611,7644	Sorry, the at-rule @-webkit-keyframes is not implemented.  
 Need on brauseri spetsiifilised @keyframes variandid. Nende jaoks on css-is olemas ka standardile sobivad @keyframes variandid.
 
-3342	Property text-rendering doesn't exist : optimizeLegibility  
-brauseri spetsiifiline, pole standardis  
-https://css-tricks.com/almanac/properties/t/text-rendering/
-
 4175	Unknown pseudo-element or pseudo-class :valid  
 pole css3 standardis, aga on tulevases css4-s  
 https://www.w3.org/TR/selectors4/#validity-pseudos
