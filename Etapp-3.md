@@ -9,11 +9,7 @@ https://jigsaw.w3.org/css-validator/
 https://github.com/FortAwesome/Font-Awesome/issues/4207
 
 <u>materialize.css</u>  
-3174,3204,7187,7276,7354,7396,7432,7468,7575,7602,7635	Sorry, the at-rule @-webkit-keyframes is not implemented.  
-Need on brauseri spetsiifilised @keyframes variandid. Nende jaoks on css-is olemas ka standardile sobivad @keyframes variandid.
-
-4173	Unknown pseudo-element or pseudo-class :valid  
-pole css3 standardis, aga on tulevases css4-s  
-https://www.w3.org/TR/selectors4/#validity-pseudos
+![](https://puu.sh/uQ1dT/8a6b2fada4.png)   
+Need on brauserite spetsiifilised @keyframes variandid. Nende jaoks on cssis olemas ka standardile sobivad @keyframes variandid.
 
 
