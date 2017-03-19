@@ -20,9 +20,4 @@ https://css-tricks.com/almanac/properties/t/text-rendering/
 pole css3 standardis, aga on tulevases css4-s  
 https://www.w3.org/TR/selectors4/#validity-pseudos
 
-4897,4941,5309,5991,7029	Property pointer-events doesn't exist : none  
-on tulevases css4 standardis  
-https://wiki.csswg.org/spec/css4-ui#pointer-events  
-http://caniuse.com/#feat=pointer
-
 
