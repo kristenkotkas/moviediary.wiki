@@ -31,7 +31,3 @@ Võib lugeda valepositiivseks, sest sinna lisatakse sisu (filmi nimi) alles pär
 ![](http://puu.sh/uFTQX/5030a26435.png)
 1. Antud juhul peab nii olema, sest `body`le lisatakse `background` jooskvalt JavaScriptiga. <br>
 2. 100% peaks täiesti õige olema väärtus olema.
-
-`history.hbs`
-![](http://puu.sh/uFU4Y/ae2bc6cbdd.png)
-Kasutades kalendrit lisab Materialize'i raamistik JavaScriptiga need sildid, mis ei ole aga standardiga kooskõlas.
