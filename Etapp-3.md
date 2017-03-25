@@ -1,13 +1,13 @@
 ## Etapp 3
 
 ### 1.7 Ajax viited
-> Kui filmide lehel otsitud filmile järjehoidja teha, siis järjehoidjaga otse sellele lehele minnes laetakse filmi sisu automaatselt. Samuti saab edasi-tagasi nuppe, et liikuda otsitud filmide vahel.
+> Kui filmide lehel otsitud filmile järjehoidja teha, siis järjehoidjaga otse sellele lehele minnes laetakse filmi sisu automaatselt. Samuti saab kasutada edasi-tagasi nuppe, et liikuda otsitud filmide vahel.
 
 ### 2.2 Pangalingi kasutamine
 > todo
 
 ### 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
-> Võrguühendusta on võimalik näiteks vaadata filmide soovide nimekirja, kus kui kasutaja on varem sellel lehel käinud, siis on brauser ära salvestanud kõik staatilised failid ning local storagesse on salvestatud filmide nimikiri, mida peaks kuvama.
+> Võrguühendusta on võimalik näiteks vaadata filmide soovide nimekirja, kus kui kasutaja on varem sellel lehel käinud, siis on brauser ära salvestanud kõik staatilised failid ning local storage'sse on salvestatud filmide nimikiri, mida kuvatakse.
 
 ### 5. Jooksvad võtted
 ## CSS kehtivus
