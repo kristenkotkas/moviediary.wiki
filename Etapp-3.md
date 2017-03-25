@@ -1,8 +1,16 @@
 ## Etapp 3
 
+### 1.7 Ajax viited
+> Kui filmide lehel otsitud filmile järjehoidja teha, siis järjehoidjaga otse sellele lehele minnes laetakse filmi sisu automaatselt. Samuti saab edasi-tagasi nuppe, et liikuda otsitud filmide vahel.
+
+### 2.2 Pangalingi kasutamine
+> todo
+
+### 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+> Võrguühendusta on võimalik näiteks vaadata filmide soovide nimekirja, kus kui kasutaja on varem sellel lehel käinud, siis on brauser ära salvestanud kõik staatilised failid ning local storagesse on salvestatud filmide nimikiri, mida peaks kuvama.
+
 ### 5. Jooksvad võtted
 ## CSS kehtivus
-https://jigsaw.w3.org/css-validator/  
 
 <u>font-awesome.css</u>  
 ![](https://puu.sh/uPVYl/f12565ae64.png)  
@@ -11,5 +19,3 @@ https://github.com/FortAwesome/Font-Awesome/issues/4207
 <u>materialize.css</u>  
 ![](https://puu.sh/uQ1dT/8a6b2fada4.png)   
 Need on brauserite spetsiifilised @keyframes variandid. Nende jaoks on cssis olemas ka standardile sobivad @keyframes variandid.
-
-
