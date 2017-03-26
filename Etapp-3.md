@@ -34,5 +34,6 @@ Võib lugeda valepositiivseks, sest sinna lisatakse sisu (filmi nimi) alles pär
 2. 100% peaks täiesti õige väärtus olema.
 
 `history.hbs`
+
 ![](https://puu.sh/uZe0c/f8c5214018.png)
 80% peaks täiesti õige olema.
