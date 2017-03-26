@@ -4,7 +4,7 @@
 > Kui filmide lehel otsitud filmile järjehoidja teha, siis järjehoidjaga otse sellele lehele minnes laetakse filmi sisu automaatselt. Samuti saab kasutada edasi-tagasi nuppe, et liikuda otsitud filmide vahel.
 
 ### 2.2 Pangalingi kasutamine
-> todo
+> Mina-lehel on link 5-eurose annetuse tegemiseks, mis suunab edasi kohalikus masinas pordil 8083 jooksvasse Pangalink-net serverisse. Makse sooritamise/katkestamise järel suunatakse tagasi veebirakenduse lehele, mis teavitab vastavalt tehingu õnnestumisest või katkestamisest.
 
 ### 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 > Võrguühendusta on võimalik näiteks vaadata filmide soovide nimekirja, kus kui kasutaja on varem sellel lehel käinud, siis on brauser ära salvestanud kõik staatilised failid ning local storage'sse on salvestatud filmide nimikiri, mida kuvatakse.
