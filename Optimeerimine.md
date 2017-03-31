@@ -31,8 +31,7 @@
 > Keskmine allalaetud failide suurus vähenes ~4 korda.  
 > Kõik staatilised failid puhverdatakse kohalikult, välja arvatud HTML leht ise.  
 > Failisuurusi saaks veelgi vähendada kui kasutada tihedamat kokkupakkimist (login lehe puhul 204KB -> 195KB), kuid see nõuab rohkem protsessori ressursse nii serverilt kui ka brauserilt ning kasvatab päringule vastamise reageerimisaega. 
-> Keskmine lehe laadimise aeg kahanes ~160ms (~620ms -> ~460ms) ilma puhverduseta ja ~315ms (~620ms -> ~305ms) koos puhverdusega.  
-> 
+> Keskmine lehe laadimise aeg kahanes ~160ms (~620ms -> ~460ms) ilma puhverduseta ja ~315ms (~620ms -> ~305ms) koos puhverdusega (Chrome inspector-iga mõõdetud).  
 
 <u>[Google PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)</u>  
 ![](https://puu.sh/v4UCt/27a93064b8.png)
