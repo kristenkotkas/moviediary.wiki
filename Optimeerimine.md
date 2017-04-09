@@ -1,7 +1,7 @@
 # Optimeerimine
+> Optimeerimise testimiseks on kasutatud logini lehte, sest see on kättesaadav, ilma autentimiseta, kõigile. Kuigi see leht vajab vähem faile kui mõned teised, siis optimeeringud kanduvad ka mujale ümber.
 
 ## Näitajad enne optimeerimist
-> Optimeerimise testimiseks on kasutatud logini lehte, sest see on kättesaadav, ilma autentimiseta, kõigile. Kuigi see leht vajab vähem faile kui mõned teised, siis optimeeringud kanduvad ka mujale ümber.
 
 <u>[Google PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)</u>  
 ![](https://puu.sh/v4Vdf/de302fdf65.png)
@@ -22,15 +22,15 @@
 > PageSpeed ei olnud rahul ka sellega, et ainult HTML faili laadimisega ei ole võimalik lehe nähtavat sisu ilma blokeerimata näidata. Selle lahenduseks pakuti välja minimaalselt vajalik CSS lehe päisesse panna, aga see läheb konflikti meie ainel nõutava kujunduse ja sisu eraldatuse nõudega. Praeguseks lahenduseks sai tehtud nii, et ainult lehekülje laadija CSS-ile on viide päises. Ülejäänud CSS tuleb asünkroonselt hiljem ning laadija kaob ära kui kogu CSS on laetud. Kasutaja jaoks laeb leht kiiremini, isegi kui selleks on ainult laadija animatsioon. PageSpeed pole selle lahendusega siiki rahul.  
 
 ## Vahelejäetud optimeeringud
-> Pingdom soovitas staatilistel failides mitte parameetreid kasutada, sest neid ei pruugita kohalikult ära puhverdada. Meil kasutab ainult üks fondi fail seda ja see on spetsiaalselt service workerisse lisatud.  
+> Pingdom soovitas staatiliste failide nimedes mitte parameetreid kasutada, sest neid ei pruugita ära puhverdada. Meil kasutab ainult üks fondi fail seda ja see on spetsiaalselt service workerisse lisatud.  
 
-> Pingdom soovitas ka serveerida staatilisi faile teiselt domeenilt, et nendega ei saadetaks kaasa küpsiseid. See tundub olevat liigne optimeerimine, mille jaoks eraldi alamdomeen luua, kuna staatiliste failidega saadetud küpsiste suurus kokku on Chrome inspektori järgi ~520 baiti.  
+> Pingdom soovitas ka serveerida staatilisi faile teiselt domeenilt, et nendega ei saadetaks kaasa küpsiseid. See tundub olevat liigne optimeerimine, mille jaoks eraldi alamdomeen luua, kuna staatiliste failidega saadetud küpsiste suurus kokku on Chrome inspectori järgi ~520 baiti.  
 
 ## Näitajad peale optimeerimist 
 ### Tähelepanekud
 > Keskmine allalaetud failide suurus vähenes ~4 korda.  
 > Kõik staatilised failid puhverdatakse kohalikult.  
-> Failisuurusi saaks veelgi vähendada kui kasutada tihedamat kokkupakkimist (login lehe puhul 204KB -> 195KB), kuid see nõuab rohkem protsessori ressursse nii serverilt kui ka brauserilt ning kasvatab päringule vastamise reageerimisaega. 
+> Failisuurusi saaks veelgi vähendada kui kasutada tihedamat kokkupakkimist (login lehe puhul 204KB -> 195KB), kuid see nõuab rohkem protsessori ressursse nii serverilt kui ka brauserilt ning kasvatab päringule vastamise reageerimisaega.  
 > Keskmine lehe laadimise aeg kahanes ~160ms (~620ms -> ~460ms) ilma puhverduseta ja ~315ms (~620ms -> ~305ms) koos puhverdusega (Chrome inspector-iga mõõdetud).  
 
 <u>[Google PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)</u>  
