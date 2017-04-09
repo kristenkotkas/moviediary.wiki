@@ -1,7 +1,7 @@
 # Optimeerimine
 
 ## Näitajad enne optimeerimist
-> Optimeerimise testimiseks on kasutatud logini lehte, sest see on kättesaadav ilma autentimiseta kõigile. Kuigi see leht vajab vähem faile kui mõned teised, siis optimeeringud kanduvad ka mujale ümber.
+> Optimeerimise testimiseks on kasutatud logini lehte, sest see on kättesaadav ilma autentimiseta, kõigile. Kuigi see leht vajab vähem faile kui mõned teised, siis optimeeringud kanduvad ka mujale ümber.
 
 <u>[Google PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)</u>  
 ![](https://puu.sh/v4Vdf/de302fdf65.png)
