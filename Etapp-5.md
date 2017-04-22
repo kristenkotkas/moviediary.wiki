@@ -2,3 +2,6 @@
 
 ### 3.3 Automaattestid
 > todo
+
+### 5. Jooksvad võtted
+> todo
