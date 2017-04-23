@@ -5,16 +5,6 @@
 Testid katavad põhilist funktsionaalsust nagu sisselogimine, navigeerimine, mitmekeelsus, filmi vaatamise lisamine nii soovidesse kui ka vaatamistesse, soovide kuvamine, kasutaja detailide kuvamine ja messenger-i funkstionaalsus.
 
 ### 5. Jooksvad võtted
-## CSS kehtivus
-
-<u>font-awesome.css</u>  
-![](https://puu.sh/uPVYl/f12565ae64.png)  
-https://github.com/FortAwesome/Font-Awesome/issues/4207
-
-<u>materialize.css</u>  
-![](https://puu.sh/uQ1dT/8a6b2fada4.png)   
-Need on brauserite spetsiifilised @keyframes variandid. Nende jaoks on cssis olemas ka standardile sobivad @keyframes variandid.
-
 ## HTML kehtivus
 
 ![](https://puu.sh/vtHzq/7d9be0791e.png)
