@@ -25,3 +25,9 @@ Kõikidel lehtedel, kus on `<noscript></noscript>`, antakse mõndadest browserit
 ![](https://puu.sh/vtI5s/73281d321a.png)
 
 User lehel JavaScriptiga laetud kood annab kokku 26 errorit. Need kõik tulevad Google Maps'ist.
+
+`movies.hbs`
+
+Pärast filmi otsimist
+![](http://puu.sh/vtJwH/ae74793973.png)
+Antud juhul peab nii olema, sest `body`le lisatakse `background` jooskvalt JavaScriptiga.
