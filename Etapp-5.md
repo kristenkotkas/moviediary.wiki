@@ -1,7 +1,7 @@
 ## Etapp 5
 
 ### 3.3 Automaattestid
-> Testimiseks sai kasutatud JUnit, Vertx-Unit, Selenium, Awaitility ja H2database teeke.
+> Testimiseks sai kasutatud JUnit, Vertx-Unit, Selenium, Awaitility ja H2database teeke.  
 Testid katavad põhilist funktsionaalsust nagu sisselogimine, navigeerimine, mitmekeelsus, filmi vaatamise lisamine nii soovidesse kui ka vaatamistesse, soovide kuvamine, kasutaja detailide kuvamine ja messenger-i funkstionaalsus.
 
 ### 5. Jooksvad võtted
