@@ -15,10 +15,10 @@ Tasub tähele panna, et JMeter ei ühendu backend-is olevasse Eventbus-i, mistõ
 ![](http://puu.sh/vIAL9/edc45cb65a.png)
 
 <u>100 kasutajaga aruanne</u>
-![]()
+![](http://puu.sh/vICSO/55e97817f2.png)
 
 <u>100 kasutajaga lehtede reageerimisaeg</u>
-![]()
+![](http://puu.sh/vID1X/8807e6eac7.png)
 
 <u>500 kasutajaga aruanne</u>
 ![](http://puu.sh/vIBYm/a70c073711.png)
