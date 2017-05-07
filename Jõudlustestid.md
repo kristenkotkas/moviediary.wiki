@@ -35,5 +35,5 @@ Tasub tähele panna, et JMeter ei ühendu backend-is olevasse Eventbus-i, mistõ
 
 ## Kokkuvõte
 
-> Tabelite ja graafikute pealt võib näha, et kuni 500 samaaegse kasutajani pole lehekülgede reageerimisajal suurt vahet. Probleem tekib kuskil 700 kasutaja juures, kui süsteem on täielikult üle koormatud ning Nginx-i vahepealne proxi ei ole nõus enam kliente teenindama ning vastab päringule HTTP koodiga 500. Samuti on näha, et keskmine reageerimisaeg on kasvanud 773ms-ni.  
+> Tabelite ja graafikute pealt võib näha, et kuni 500 samaaegse kasutajani pole lehekülgede reageerimisajal suurt vahet. Probleem tekib kuskil 700 kasutaja juures, kui süsteem on täielikult üle koormatud ning Nginx-i vahepealne proksi ei ole nõus enam kliente teenindama ning vastab päringule HTTP koodiga 500. Samuti on näha, et keskmine reageerimisaeg on kasvanud 773ms-ni.  
 Optimeerida saaks reageerimisaegu kui Handlebars-ga loodud HTML lehtede asemel kasutada staatilisi lehti. Samas ilmselt suurimaks koormuseks on websocketiga ühendused Eventbus-i ning backend-ist päringute tegemine andmebaasi ja erinevatesse välistesse API-desse, mida selle võtte juures ei testitud.
