@@ -26,7 +26,9 @@ Pärast sarja otsimist
 ![](https://puu.sh/vtJOw/e4b2de41bb.png)
 Sama mis filmilgi, et antud juhul peab nii olema, sest `body`le lisatakse `background` jooskvalt JavaScriptiga.
 
-`history.hbs`
+`history.hbs` 
+ja
+`statistics.hbs`
 
 ![](https://puu.sh/vX9jM/9177d64ba1.png)
 Esineb erroreid MaterializeCSS Datepickeris.
