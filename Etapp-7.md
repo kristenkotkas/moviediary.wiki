@@ -7,6 +7,12 @@
 
 Kõikidel lehtedel, kus on `<noscript></noscript>`, antakse mõndadest browseritest (nt Chromes) JavaScriptiga laetud koodist mitu errorit, seda sellepärast, et browser üritab seda koodi escapeda, ning validaator annab selle kohta vea, nt. Mozilla Firefoxis võetud koodis seda viga ei esine ja antud osa koodist on valiidne.
 
+`user.hbs`
+
+![](https://puu.sh/vtI5s/73281d321a.png)
+
+User lehel JavaScriptiga laetud kood annab kokku 26 errorit. Need kõik tulevad Google Maps'ist.
+
 `movies.hbs`
 
 Pärast filmi otsimist
