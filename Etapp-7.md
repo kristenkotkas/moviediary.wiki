@@ -18,10 +18,15 @@ User lehel JavaScriptiga laetud kood annab kokku 26 errorit. Need kõik tulevad 
 Pärast filmi otsimist
 ![](http://puu.sh/vX9cc/6109b57cff.png)
 Antud juhul peab nii olema, sest `body`le lisatakse `background` jooskvalt JavaScriptiga.
-Lisaks esineb erinevaid erroreid MaterializeCSS'st.
+Lisaks esineb erroreid MaterializeCSS Datepickeris.
 
 `series.hbs`
 
 Pärast sarja otsimist
 ![](https://puu.sh/vtJOw/e4b2de41bb.png)
 Sama mis filmilgi, et antud juhul peab nii olema, sest `body`le lisatakse `background` jooskvalt JavaScriptiga.
+
+`history.hbs`
+
+![](https://puu.sh/vX9jM/9177d64ba1.png)
+Lisaks esineb erroreid MaterializeCSS Datepickeris.
