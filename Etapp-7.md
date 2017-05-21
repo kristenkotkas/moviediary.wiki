@@ -29,4 +29,4 @@ Sama mis filmilgi, et antud juhul peab nii olema, sest `body`le lisatakse `backg
 `history.hbs`
 
 ![](https://puu.sh/vX9jM/9177d64ba1.png)
-Lisaks esineb erroreid MaterializeCSS Datepickeris.
+Esineb erroreid MaterializeCSS Datepickeris.
