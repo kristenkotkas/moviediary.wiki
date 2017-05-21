@@ -16,8 +16,9 @@ User lehel JavaScriptiga laetud kood annab kokku 26 errorit. Need kõik tulevad 
 `movies.hbs`
 
 Pärast filmi otsimist
-![](http://puu.sh/vtJwH/ae74793973.png)
+![](http://puu.sh/vX9cc/6109b57cff.png)
 Antud juhul peab nii olema, sest `body`le lisatakse `background` jooskvalt JavaScriptiga.
+Lisaks esineb erinevaid erroreid MaterializeCSS'st.
 
 `series.hbs`
 
