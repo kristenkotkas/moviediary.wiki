@@ -6,7 +6,7 @@ Meeskonna liikmed:
 - Alar Leemet - Front-/Backend
 
 Viited:
-- [Testkeskkond](https://movies.kyngas.eu)  
+- [Live-keskkond](https://moviediary.eu/)  
 - [Projektiplaan](https://github.com/kristenkotkas/moviediary/wiki/Projektiplaan)
 - [Prototüüp](https://github.com/kristenkotkas/moviediary/wiki/Protot%C3%BC%C3%BCp)
 
